@@ -11,9 +11,8 @@ clock=pygame.time.Clock()
 Bodies=[]
 for _ in range(25):
     Color=(random.randint(125,225),random.randint(125,225),random.randint(125,225))
-    #Radius=random.randint(20,25)
-    Mass= random.randint(10,15)
-    Radius=Mass*3
+    Radius=random.randint(20,25)
+    Mass= Radius**3
     X_pos=random.randint(Radius,WIDTH-Radius)
     Y_pos=random.randint(Radius,HEIGHT-Radius)
     X_vel=random.choice([-4,-3,-2,2,3,4])
